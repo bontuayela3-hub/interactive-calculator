@@ -9,14 +9,16 @@
 </head>
 <body>
     <div class="container">
-    <h1 class="h1">Interactive Calculator</h1>
-    <div class="form-group">
+    <h1>Interactive Calculator</h1>
     <input type="text" id ="interactive" class="form-control" placeholder="Enter first number ">
     <input type="text" id ="interactive2" class="form-control" placeholder="Enter second number">
-    <input type="text" id ="interactive3" class="form-control" placeholder="select operator">
-    <button id="calculator" onclick="calculate()">Calculate</button>
-    <button id="clear" onclick="clear()">Clear</button>
+     <select id="operator">
+      <option value="">Select Operator</option>
+      <option value="+">Addition (+)</option>
+      <option value="-">Subtraction (-)</option>
+      <option value="*">Multiplication (*)</option>
+      <option value="/">Division (÷)</option>
+    </select>
     <p id="result"></p>
-    </div>
 </body>
 </html>
