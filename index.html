@@ -1,33 +1,53 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.rtl.min.css" integrity="sha384-gXt9imSW0VcJVHezoNQsP+TNrjYXoGcrqBZJpry9zJt8PCQjobwmhMGaDHTASo9N" crossorigin="anonymous">
-    <title>interactive calculator</title>
+    <title>Interactive Calculator</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <div class="container">
-    <h1>Interactive Calculator</h1>
-    <input type="text" id ="interactive" class="form-control" placeholder="Enter first number ">
-    <input type="text" id ="interactive2" class="form-control" placeholder="Enter second number">
 
-     <select id="operator">
-      <option value="">Select Operator</option>
-      <option value="+">Addition (+)</option>
-      <option value="-">Subtraction (-)</option>
-      <option value="*"git>Multiplication (*)</option>
-      <option value="/">Division (÷)</option>
+<div class="container">
+<h1>Interactive Calculator</h1>
+<button type="button" id="theme-toggle">
+    Dark mode
+</button>
+<form id="calculator">
+ <input
+    type="number"
+    id="num1"
+    placeholder="Enter first number"
+    step="any"
+>
+<input
+    type="number"
+    id="num2"
+    placeholder="Enter second number"
+    step="any"
+>
+<select id="operator">
+    <option value="">Select operator</option>
+    <option value="+">Addition (+)</option>
+    <option value="-">Subtraction (-)</option>
+    <option value="*">Multiplication (*)</option>
+    <option value="/">Division (/)</option>
+    <option value="%">Modulo (%)</option>
+    <option value="^">Power (^)</option>
     </select>
-
-    <div id="result">Result:</div>
-
-    <h2>Exercise</h2>
-    <p>1: Add a clear button.</p>
-    <p>2: Prevent division by zero.</p>
-  </div>
-
- 
+    <button type="submit">Calculate</button>
+    <button type="reset" class="secondary">Reset</button>
+</form>
+<div id="result" aria-live="polite"></div>
+<section class="history">
+    <h2>Calculation History</h2>
+    <ul id="history-list"></ul>
+    <button type="button" id="clear-history" class="secondary">
+    Clear History
+</button>
+</section>
+</div>
+ <script src="js/script.js" defer></script>
 </body>
 </html>

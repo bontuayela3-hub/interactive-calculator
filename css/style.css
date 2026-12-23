@@ -1,9 +1,141 @@
- * { box-sizing: border-box; }
 
-    body {
-      font-family: "Segoe UI", Arial, sans-serif;
-      color: #212529;
-      margin: 0;
-      padding: 0 24px 40px;
-      background: #fff;
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #212529;
+    background: #ffffff;
+}
+
+/* Main container */
+.container {
+    max-width: 1060px;
+    margin: 0 auto;
+}
+
+/* Main heading */
+h1 {
+    margin: 0 0 20px;
+    color: #0d6efd;
+    font-size: 2.5rem;
+}
+
+/* Form layout */
+form {
+    padding: 0 22px;
+}
+
+/* Input and dropdown styling */
+input,
+select {
+    display: block;
+    width: 100%;
+    margin-bottom: 24px;
+    padding: 14px 18px;
+    font: inherit;
+    color: #212529;
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+}
+
+/* Input focus effects */
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.25);
+}
+
+/* Primary buttons */
+button {
+    margin-top: 16px;
+    padding: 12px 20px;
+    font: inherit;
+    color: #ffffff;
+    background: #0d6efd;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+    background: #0b5ed7;
+}
+
+/* Secondary buttons */
+button.secondary {
+    background: #6c757d;
+}
+
+button.secondary:hover {
+    background: #5c636a;
+}
+
+/* Result section */
+#result {
+    padding: 0 22px;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+/* Error message */
+#result.error {
+    color: #dc3545;
+}
+
+/* History section */
+.history {
+    padding: 0 22px;
+}
+
+.history li {
+    margin-bottom: 6px;
+}
+/* Theme toggle positioning */
+#theme-toggle {
+    float: right;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+/* Clear float before form */
+h1 + #theme-toggle + form {
+    clear: both;
+}
+
+/* Dark theme */
+body.dark {
+    color: #f8f9fa;
+    background: #212529;
+}
+
+/* Dark theme form controls */
+body.dark input,
+body.dark select {
+    color: #f8f9fa;
+    background-color: #2b3035;
+    border-color: #495057;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.75rem;
     }
+
+    form,
+    #result,
+    .history {
+        padding: 0;
+    }
+
+    form button {
+        width: 100%;
+    }
+}
