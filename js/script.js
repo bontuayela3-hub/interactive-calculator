@@ -17,4 +17,12 @@ form.addEventListener("submit", function(event) {
     const operator = operatorInput.value;
 
     console.log(first, second, operator);
+    if (first === "" || second === "") {
+    result.textContent = "Please enter both numbers.";
+    return;
+}
 });
+if (operator === "") {
+    result.textContent = "Please select an operator.";
+    return;
+}
