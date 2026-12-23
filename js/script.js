@@ -81,3 +81,6 @@ firstInput.addEventListener("input", function () {
 secondInput.addEventListener("input", function () {
     showMessage("");
 });
+operatorInput.addEventListener("change", function () {
+    showMessage("");
+});
