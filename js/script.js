@@ -84,3 +84,6 @@ secondInput.addEventListener("input", function () {
 operatorInput.addEventListener("change", function () {
     showMessage("");
 });
+form.addEventListener("reset", function () {
+    showMessage("");
+});
