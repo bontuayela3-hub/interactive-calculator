@@ -69,3 +69,8 @@ if (!Number.isFinite(answer)) {
 
 const rounded = Number(answer.toPrecision(12));
 result.textContent = "Result: " + rounded;
+
+function showMessage(message, isError = false) {
+    result.textContent = message;
+    result.classList.toggle("error", isError);
+}
