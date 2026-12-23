@@ -61,3 +61,8 @@ else {
     result.textContent = "Invalid operator.";
     return;
 }
+
+if (!Number.isFinite(answer)) {
+    result.textContent = "Invalid calculation result.";
+    return;
+}
