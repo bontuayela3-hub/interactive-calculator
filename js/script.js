@@ -66,3 +66,5 @@ if (!Number.isFinite(answer)) {
     result.textContent = "Invalid calculation result.";
     return;
 }
+
+const rounded = Number(answer.toPrecision(12));
