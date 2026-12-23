@@ -26,3 +26,6 @@ if (operator === "") {
     result.textContent = "Please select an operator.";
     return;
 }
+const a = Number(first);
+const b = Number(second);
+let answer;
