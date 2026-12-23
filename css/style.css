@@ -50,3 +50,50 @@ select:focus {
     border-color: #86b7fe;
     box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.25);
 }
+
+/* Primary buttons */
+button {
+    margin-top: 16px;
+    padding: 12px 20px;
+    font: inherit;
+    color: #ffffff;
+    background: #0d6efd;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+    background: #0b5ed7;
+}
+
+/* Secondary buttons */
+button.secondary {
+    background: #6c757d;
+}
+
+button.secondary:hover {
+    background: #5c636a;
+}
+
+/* Result section */
+#result {
+    padding: 0 22px;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+/* Error message */
+#result.error {
+    color: #dc3545;
+}
+
+/* History section */
+.history {
+    padding: 0 22px;
+}
+
+.history li {
+    margin-bottom: 6px;
+}
