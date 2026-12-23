@@ -38,3 +38,11 @@ else if (operator === "-") {
 else if (operator === "/") {
     answer = a / b;
 }
+else if (operator === "/") {
+    if (b === 0) {
+        result.textContent = "Cannot divide by zero.";
+        return;
+    }
+
+    answer = a / b;
+}
