@@ -97,3 +97,45 @@ button.secondary:hover {
 .history li {
     margin-bottom: 6px;
 }
+/* Theme toggle positioning */
+#theme-toggle {
+    float: right;
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+/* Clear float before form */
+h1 + #theme-toggle + form {
+    clear: both;
+}
+
+/* Dark theme */
+body.dark {
+    color: #f8f9fa;
+    background: #212529;
+}
+
+/* Dark theme form controls */
+body.dark input,
+body.dark select {
+    color: #f8f9fa;
+    background-color: #2b3035;
+    border-color: #495057;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.75rem;
+    }
+
+    form,
+    #result,
+    .history {
+        padding: 0;
+    }
+
+    form button {
+        width: 100%;
+    }
+}
