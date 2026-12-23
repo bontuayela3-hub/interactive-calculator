@@ -29,3 +29,6 @@ if (operator === "") {
 const a = Number(first);
 const b = Number(second);
 let answer;
+if (operator === "+") {
+    answer = a + b;
+}
