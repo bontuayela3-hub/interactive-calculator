@@ -5,89 +5,78 @@ const firstInput = document.getElementById("num1");
 const secondInput = document.getElementById("num2");
 const operatorInput = document.getElementById("operator");
 
+// Display messages
+function showMessage(message, isError = false) {
+    result.textContent = message;
+    result.classList.toggle("error", isError);
+}
 
+// Handle form submission
 form.addEventListener("submit", function (event) {
-    event.preventDefault();
-});
-form.addEventListener("submit", function(event) {
     event.preventDefault();
 
     const first = firstInput.value;
     const second = secondInput.value;
     const operator = operatorInput.value;
 
-    console.log(first, second, operator);
+    // Validate empty inputs
     if (first === "" || second === "") {
-    result.textContent = "Please enter both numbers.";
-    return;
-}
-});
-if (operator === "") {
-    result.textContent = "Please select an operator.";
-    return;
-}
-const a = Number(first);
-const b = Number(second);
-let answer;
-if (operator === "+") {
-    answer = a + b;
-}
-else if (operator === "-") {
-    answer = a - b;
-}
-else if (operator === "/") {
-    answer = a / b;
-}
-else if (operator === "/") {
-    if (b === 0) {
-        result.textContent = "Cannot divide by zero.";
+        showMessage("Please enter both numbers.", true);
         return;
     }
 
-    answer = a / b;
-}
-else if (operator === "%") {
-    if (b === 0) {
-        result.textContent = "Cannot divide by zero.";
+    // Validate operator
+    if (operator === "") {
+        showMessage("Please select an operator.", true);
         return;
     }
 
-    answer = a % b;
-}
-else if (operator === "^") {
-    answer = a ** b;
-}
-else {
-    result.textContent = "Invalid operator.";
-    return;
-}
+    // Convert inputs to numbers
+    const a = Number(first);
+    const b = Number(second);
 
-if (!Number.isFinite(answer)) {
-    result.textContent = "Invalid calculation result.";
-    return;
-}
+    if (!Number.isFinite(a) || !Number.isFinite(b)) {
+        showMessage("Please enter valid numbers.", true);
+        return;
+    }
 
-const rounded = Number(answer.toPrecision(12));
-result.textContent = "Result: " + rounded;
+    let answer;
 
-function showMessage(message, isError = false) {
-    result.textContent = message;
-    result.classList.toggle("error", isError);
-}
-firstInput.addEventListener("input", function () {
-    showMessage("");
-});
+    // Perform calculation
+    if (operator === "+") {
+        answer = a + b;
+    } else if (operator === "-") {
+        answer = a - b;
+    } else if (operator === "*") {
+        answer = a * b;
+    } else if (operator === "/") {
+        if (b === 0) {
+            showMessage("Cannot divide by zero.", true);
+            return;
+        }
+        answer = a / b;
+    } else if (operator === "%") {
+        if (b === 0) {
+            showMessage("Cannot divide by zero.", true);
+            return;
+        }
+        answer = a % b;
+    } else if (operator === "^") {
+        answer = a ** b;
+    } else {
+        showMessage("Invalid operator.", true);
+        return;
+    }
 
-secondInput.addEventListener("input", function () {
-    showMessage("");
+    // Validate result
+    if (!Number.isFinite(answer)) {
+        showMessage("Invalid calculation result.", true);
+        return;
+    }
+
+    // Round result
+    const rounded = Number(answer.toPrecision(12));
+
+    // Display result
+    showMessage("Result: " + rounded);
 });
-operatorInput.addEventListener("change", function () {
-    showMessage("");
-});
-form.addEventListener("reset", function () {
-    showMessage("");
-});
-if (!Number.isFinite(a) || !Number.isFinite(b)) {
-    showMessage("Please enter valid numbers.", true);
-    return;
-}
