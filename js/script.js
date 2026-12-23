@@ -57,3 +57,7 @@ else if (operator === "%") {
 else if (operator === "^") {
     answer = a ** b;
 }
+else {
+    result.textContent = "Invalid operator.";
+    return;
+}
