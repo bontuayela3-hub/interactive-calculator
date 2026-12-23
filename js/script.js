@@ -74,3 +74,10 @@ function showMessage(message, isError = false) {
     result.textContent = message;
     result.classList.toggle("error", isError);
 }
+firstInput.addEventListener("input", function () {
+    showMessage("");
+});
+
+secondInput.addEventListener("input", function () {
+    showMessage("");
+});
