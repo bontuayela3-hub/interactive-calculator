@@ -35,3 +35,6 @@ if (operator === "+") {
 else if (operator === "-") {
     answer = a - b;
 }
+else if (operator === "/") {
+    answer = a / b;
+}
