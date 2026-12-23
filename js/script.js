@@ -87,3 +87,7 @@ operatorInput.addEventListener("change", function () {
 form.addEventListener("reset", function () {
     showMessage("");
 });
+if (!Number.isFinite(a) || !Number.isFinite(b)) {
+    showMessage("Please enter valid numbers.", true);
+    return;
+}
