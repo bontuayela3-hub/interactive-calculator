@@ -9,3 +9,12 @@ const operatorInput = document.getElementById("operator");
 form.addEventListener("submit", function (event) {
     event.preventDefault();
 });
+form.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const first = firstInput.value;
+    const second = secondInput.value;
+    const operator = operatorInput.value;
+
+    console.log(first, second, operator);
+});
