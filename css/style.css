@@ -172,3 +172,51 @@ body.dark .history {
 body.dark .history li {
     background: #2b3035;
 }
+
+
+/* History record layout */
+.history li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+/* Delete history button */
+.history .delete-history {
+    flex-shrink: 0;
+    margin: 0;
+    padding: 8px 12px;
+    background: #dc3545;
+}
+
+.history .delete-history:hover {
+    background: #bb2d3b;
+}
+
+/* Empty history */
+.history .empty-history {
+    color: #6c757d;
+}
+
+/* Dark theme history */
+body.dark .history li {
+    background: #343a40;
+}
+
+body.dark .history .empty-history {
+    color: #adb5bd;
+}
+
+/* Mobile history */
+@media (max-width: 600px) {
+    .history li {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
