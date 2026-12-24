@@ -1,5 +1,19 @@
 // Store calculation history
 let calculationHistory = [];
+
+// Save a calculation to history
+function saveHistory(first, operator, second, answer) {
+    const record = {
+        id: Date.now(),
+        first: first,
+        operator: operator,
+        second: second,
+        answer: answer,
+        date: new Date().toLocaleString()
+    };
+
+    calculationHistory.push(record);
+}
 const form = document.getElementById("calculator");
 const result = document.getElementById("result");
 
