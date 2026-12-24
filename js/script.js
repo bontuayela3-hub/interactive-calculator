@@ -110,8 +110,16 @@ form.addEventListener("submit", function (event) {
     // Round result
     const rounded = Number(answer.toPrecision(12));
 
-    // Display result
-    showMessage("Result: " + rounded);
+    
+    // Save successful calculation
+saveHistory(a, operator, b, rounded);
+
+// Update history display
+renderHistory();
+
+// Display result
+showMessage("Result: " + rounded);
+
 });
 // Clear result when inputs change
 firstInput.addEventListener("input", function () {
