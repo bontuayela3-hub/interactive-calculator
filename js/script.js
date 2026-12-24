@@ -80,3 +80,23 @@ form.addEventListener("submit", function (event) {
     // Display result
     showMessage("Result: " + rounded);
 });
+// Clear result when inputs change
+firstInput.addEventListener("input", function () {
+    showMessage("");
+});
+
+secondInput.addEventListener("input", function () {
+    showMessage("");
+});
+
+// Clear result when operator changes
+operatorInput.addEventListener("change", function () {
+    showMessage("");
+});
+
+// Clear result when form resets
+form.addEventListener("reset", function () {
+    showMessage("");
+});
+
+q
