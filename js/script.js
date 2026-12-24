@@ -12,7 +12,23 @@ function saveHistory(first, operator, second, answer) {
         date: new Date().toLocaleString()
     };
 
+
     calculationHistory.push(record);
+}
+
+
+// Display calculation history
+function renderHistory() {
+    historyList.innerHTML = "";
+
+    calculationHistory.forEach(function (record) {
+        const li = document.createElement("li");
+
+        li.textContent =
+            `${record.first} ${record.operator} ${record.second} = ${record.answer}`;
+
+        historyList.appendChild(li);
+    });
 }
 const form = document.getElementById("calculator");
 const result = document.getElementById("result");
@@ -20,7 +36,8 @@ const result = document.getElementById("result");
 const firstInput = document.getElementById("num1");
 const secondInput = document.getElementById("num2");
 const operatorInput = document.getElementById("operator");
-
+const historyList = document.getElementById("history-list");
+const clearHistoryButton = document.getElementById("clear-history");
 // Display messages
 function showMessage(message, isError = false) {
     result.textContent = message;
@@ -114,4 +131,3 @@ operatorInput.addEventListener("change", function () {
 form.addEventListener("reset", function () {
     showMessage("");
 });
-feat: add grade history section
