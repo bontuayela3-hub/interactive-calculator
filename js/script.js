@@ -98,5 +98,4 @@ operatorInput.addEventListener("change", function () {
 form.addEventListener("reset", function () {
     showMessage("");
 });
-
-q
+feat: add grade history section
